@@ -1,0 +1,12 @@
+{
+  "name": "Ai",
+  "description": "Ai in app",
+  "authors": [
+    {
+      "name": "zak"
+    }
+  ],
+  "version": "1.0.0",
+  "main": "index.js",
+  "hash": "47f0f741d72233093669a1ff7a702ffcea9dc71942563a0257234cdfcc4f0a3f"
+}
