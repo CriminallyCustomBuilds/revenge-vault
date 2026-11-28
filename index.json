@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "name": "Revenge Vault",
+  "description": "Plugins published to the Revenge Vault registry.",
+  "plugins": {
+    "gemini-integration-aiz4": {
+      "name": "Gemini Integration",
+      "description": "Adds a simple button to the chat bar to mock Gemini interactions within the UI.",
+      "author": "zak",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/CriminallyCustomBuilds/revenge-vault/main/gemini-integration-aiz4@1.0.0.zip",
+          "sha256": "41d364f86bdcd2e1521e135ca3d59b9b70030064488366a84ad1da06ba57aa60",
+          "size": 1155,
+          "dependencies": {
+            "revenge.api": {
+              "version": "*"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
