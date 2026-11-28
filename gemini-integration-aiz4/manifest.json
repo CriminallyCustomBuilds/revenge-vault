@@ -1,0 +1,12 @@
+{
+  "name": "Gemini Integration",
+  "description": "Adds a simple button to the chat bar to mock Gemini interactions within the UI.",
+  "authors": [
+    {
+      "name": "zak"
+    }
+  ],
+  "version": "1.0.0",
+  "main": "index.js",
+  "hash": "a2708d48c427b2a4b37eb8afc5aae085eeb620c45a4cfe9be0a43005ae03338c"
+}
