@@ -3,31 +3,18 @@
   "name": "Revenge Vault",
   "description": "Plugins published to the Revenge Vault registry.",
   "plugins": {
-    "gemini-integration-aiz4": {
-      "name": "Gemini Integration",
-      "description": "Adds a simple button to the chat bar to mock Gemini interactions within the UI.",
+    "ai-c7j2": {
+      "name": "Ai",
+      "description": "Ai in app",
       "author": "zak",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.0"
       },
       "versions": {
         "1.0.0": {
-          "url": "https://raw.githubusercontent.com/CriminallyCustomBuilds/revenge-vault/main/gemini-integration-aiz4@1.0.0.zip",
-          "sha256": "41d364f86bdcd2e1521e135ca3d59b9b70030064488366a84ad1da06ba57aa60",
-          "size": 1155,
-          "dependencies": {
-            "revenge.api": {
-              "version": "*"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "1.0.1": {
-          "url": "https://raw.githubusercontent.com/CriminallyCustomBuilds/revenge-vault/main/gemini-integration-aiz4@1.0.1.zip",
-          "sha256": "eacffe20220ec23a5d6faca8a6408df0ae7546efb82aa42871eebddd0eed408b",
-          "size": 2941,
+          "url": "https://raw.githubusercontent.com/CriminallyCustomBuilds/revenge-vault/main/ai-c7j2@1.0.0.zip",
+          "sha256": "3c738389658aa6e3e5aba87b2f8a9878b1f28e35b8f5e703c942ac16554139ed",
+          "size": 18338,
           "dependencies": {
             "revenge.api": {
               "version": "*"
